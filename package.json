@@ -1,0 +1,17 @@
+{
+  "name": "traza",
+  "private": true,
+  "description": "App para aprender algoritmos en Python: traza paso a paso, predicción, detector de errores y exámenes sin ayuda.",
+  "license": "MIT",
+  "scripts": {
+    "build:engine": "python3 scripts/build_engine.py",
+    "validate": "node tests/dump.js > /tmp/traza-contenido.json && python3 tests/validate.py /tmp/traza-contenido.json",
+    "e2e": "python3 tests/e2e.py node_modules test-results",
+    "benchmark": "node tests/dump.js > /tmp/traza-contenido.json && cd tests && python3 benchmark.py /tmp/traza-contenido.json > ../docs/resultados.md",
+    "serve": "python3 -m http.server 8000"
+  },
+  "devDependencies": {
+    "codemirror": "5.65.16",
+    "pyodide": "0.26.4"
+  }
+}

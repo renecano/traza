@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Traza</title>
+<meta name="claude:search" content="Traza es una app para aprender algoritmos y estructuras de datos en Python, al estilo de Mimo o Duolingo. Sigues una ruta de lecciones cortas: sintaxis de listas, diccionarios y sets, complejidad Big O y patrones como hash map, dos punteros, ventana deslizante, pila, búsqueda binaria y sumas prefijo, con problemas tipo LeetCode. Cada lección combina un visualizador paso a paso del código, quizzes, ejercicios de llenar huecos y un editor que corre tests reales y mide la velocidad, con pistas, racha y repaso espaciado.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700&family=Red+Hat+Mono:wght@400;500;600&family=Red+Hat+Text:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#ruta" aria-label="Traza, inicio">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="9" width="8" height="14" rx="2" fill="none" stroke="#fff" stroke-width="2.4"/><rect x="12" y="9" width="8" height="14" rx="2" fill="#e0115f"/><rect x="22" y="9" width="8" height="14" rx="2" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M16 27v3M13 28l3-3 3 3" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>
+      Traza
+    </a>
+    <nav class="nav" aria-label="Secciones">
+      <a href="#ruta" data-r="ruta">Inicio</a>
+      <a href="#repaso" data-r="repaso">Repaso <span class="badge hidden" id="due"></span></a>
+      <a href="#examenes" data-r="examenes">Exámenes</a>
+      <a href="#lab" data-r="lab">Laboratorio</a>
+      <a href="#chuleta" data-r="chuleta">Chuleta</a>
+    </nav>
+    <div class="stats" id="stats"></div>
+  </div>
+</header>
+<main id="app"><div class="loading">Cargando Traza…</div></main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/python/python.min.js"></script>
+<script src="engine.js"></script>
+<script src="content.js"></script>
+<script src="content-extra.js"></script>
+<script src="content-learn.js"></script>
+<script src="content-spec.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
