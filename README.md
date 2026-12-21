@@ -49,7 +49,9 @@ Traza convierte esa tabla en el centro del aprendizaje. El razonamiento detrás 
 
 ### En vivo
 
-Pendiente de despliegue. Hoy Traza corre como un artifact privado dentro de Claude, que es donde funcionan el tutor y el dictado. Como es una página estática, se puede desplegar tal cual en GitHub Pages u otro hosting estático (ver [Siguiente paso](#siguiente-paso)).
+**https://traza-murex-five.vercel.app**
+
+Desplegado en Vercel como sitio estático (sin build; ver `vercel.json`). Cada push a `main` se publica solo. Fuera de Claude no aparecen el tutor ni el dictado, la revisión de tu idea pasa a autoevaluación y el progreso se guarda en `localStorage` de tu navegador. Todo lo demás (Python, trazas, tests, detector, exámenes) funciona igual.
 
 ### Local
 
@@ -139,7 +141,7 @@ El tutor solo existe cuando Traza corre dentro de Claude, a través de la capaci
 
 ## Siguiente paso
 
-1. **Desplegar** como sitio estático (GitHub Pages) para usarlo sin Claude.
+1. **Dominio propio** (por ejemplo, un subdominio de renecano.com) en lugar del de Vercel.
 2. **Cuentas y sincronización** fuera de Claude, para no depender de un solo navegador.
 3. **Tutor fuera de Claude** mediante una API propia, con las mismas reglas.
 4. **Más contenido:** árboles, grafos, heaps, recursión y programación dinámica; ruta en C++ para ICPC.
