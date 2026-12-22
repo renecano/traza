@@ -1,169 +1,169 @@
 # Traza
 
-**Aprende algoritmos en Python viendo, prediciendo y trazando tu código paso a paso.** Una ruta de lecciones cortas al estilo de Mimo, pensada para quien se atora con los índices, los diccionarios y con saber por dónde empezar, no solo con "la respuesta".
+**Learn algorithms in Python by watching, predicting and tracing your code step by step.** A path of short lessons in the style of Mimo, made for people who get stuck on indices, dictionaries and knowing where to start, not just on "the answer". The app is in Spanish.
 
-![Inicio de Traza: sesión de hoy, meta diaria y ruta por unidades](docs/img/inicio.png)
+![Traza's home: today's session, daily goal and path by units](docs/img/inicio.png)
 
 ---
 
-## El problema
+## The problem
 
-Las plataformas de práctica te dicen si tu código pasó o no. No te enseñan a **simular el código en tu cabeza**, y esa suele ser la habilidad que falta.
+Practice platforms tell you whether your code passed or not. They don't teach you to **simulate the code in your head**, and that is often the missing skill.
 
-- Un grupo de trabajo internacional (ITiCSE 2004) evaluó a estudiantes de siete países en dos tareas: predecir qué hace un fragmento de código y completar código casi terminado. Muchos fallaron, lo que apunta a un dominio frágil de habilidades que son prerrequisito para resolver problemas ([Lister et al., 2004](https://doi.org/10.1145/1041624.1041673)).
-- Traza nació de una sesión real con dos problemas "fáciles" de LeetCode (1961 y Two Sum). Los tres errores fueron de simulación, no de estrategia: reemplazar en vez de acumular (`string = w`), una condición que siempre era verdadera (`n + (target − n) == target`) y guardar con la llave equivocada (`vistos[num2] = i`). Cada uno se resolvió en cuanto se llenó a mano una tabla con el valor de cada variable vuelta por vuelta.
+- An international working group (ITiCSE 2004) assessed students from seven countries on two tasks: predicting what a piece of code does and completing nearly finished code. Many failed, which points to a fragile grasp of skills that are prerequisites for problem solving ([Lister et al., 2004](https://doi.org/10.1145/1041624.1041673)).
+- Traza was born from a real session with two "easy" LeetCode problems (1961 and Two Sum). All three mistakes were about simulation, not strategy: replacing instead of accumulating (`string = w`), a condition that was always true (`n + (target − n) == target`) and storing under the wrong key (`vistos[num2] = i`). Each one was solved as soon as a table with the value of every variable, iteration by iteration, was filled in by hand.
 
-Traza convierte esa tabla en el centro del aprendizaje. El razonamiento detrás de cada decisión, con sus fuentes y límites, está en [docs/metodologia.md](docs/metodologia.md).
+Traza turns that table into the center of learning. The reasoning behind each decision, with its sources and limits, is in [docs/metodologia.md](docs/metodologia.md).
 
-## Qué hace
+## What it does
 
-**Un solo recorrido.** La *Sesión de hoy* arma lo que toca: calentamiento para reconocer patrones, un ejercicio sobre tu error más frecuente, los repasos del día y la siguiente lección. Al terminar puedes seguir sin salir de la pantalla.
+**A single path.** *Today's session* puts together what is due: a warm-up to recognize patterns, an exercise on your most frequent mistake, the day's reviews and the next lesson. When you finish, you can go on without leaving the screen.
 
-**Cada problema va de más ayuda a menos:**
+**Each problem goes from more help to less:**
 
-| Paso | Qué haces |
+| Step | What you do |
 |---|---|
-| ¿Qué patrón usarías? | 30 segundos para elegir el patrón y la complejidad, antes de pensar en código |
-| Tu idea | Escribes (o dictas) en 2–3 frases cómo lo resolverías; el tutor la revisa sin darte código |
-| Mírala correr y predice | La traza se detiene en 3 momentos y no avanza hasta que predices el valor de una variable |
-| Trázala a mano | Llenas la tabla vuelta por vuelta con otra entrada; te marca dónde te separaste del código |
-| Ordénala | Acomodas las líneas revueltas con su sangría; a veces sobra una pieza con un error típico |
-| Complétala | Llenas huecos; si escribes algo distinto que funciona, también cuenta |
-| Escríbela sin ayuda | Editor con tests reales, prueba de velocidad, pistas por niveles, tutor y traza de tu propio código |
-| Lo que te llevas | Complejidad, la idea clave y los errores que se detectaron en esa lección |
+| Which pattern would you use? | 30 seconds to choose the pattern and the complexity, before thinking about code |
+| Your idea | You write (or dictate) in 2–3 sentences how you would solve it; the tutor reviews it without giving you code |
+| Watch it run and predict | The trace stops at 3 moments and does not advance until you predict the value of a variable |
+| Trace it by hand | You fill in the table iteration by iteration with another input; it shows you where you diverged from the code |
+| Put it in order | You arrange the shuffled lines with their indentation; sometimes there is an extra piece with a typical mistake |
+| Complete it | You fill in blanks; if you write something different that works, it also counts |
+| Write it without help | Editor with real tests, speed test, tiered hints, tutor and a trace of your own code |
+| What you take away | Complexity, the key idea and the mistakes detected in that lesson |
 
-![Visualizador: índices arriba, valores dentro, punteros abajo](docs/img/visualizador.png)
+![Visualizer: indices on top, values inside, pointers below](docs/img/visualizador.png)
 
-**Detector de errores.** Cuando tu código falla, Traza te dice qué **tipo** de error cometiste y en qué línea (13 tipos: índice vs valor, reemplazar en vez de acumular, llave equivocada, condición que siempre se cumple, `return` antes de tiempo, salirse por uno, ciclo infinito, búsqueda O(n) escondida en un ciclo, …). Se acumulan en un **mapa de errores** y se practican con ejercicios de "encuentra el error". Detalle en [docs/detector.md](docs/detector.md).
+**Mistake detector.** When your code fails, Traza tells you what **type** of mistake you made and on which line (13 types: index vs. value, replacing instead of accumulating, wrong key, condition that always holds, early `return`, off by one, infinite loop, O(n) search hidden in a loop, …). They accumulate in a **mistake map** and are practiced with "find the bug" exercises. Details in [docs/detector.md](docs/detector.md).
 
-![El detector reconoce una llave de diccionario equivocada](docs/img/detector.png)
+![The detector recognizes a wrong dictionary key](docs/img/detector.png)
 
-**Además:**
-- **Exámenes sin ayuda**: 8 exámenes con tiempo, sin pistas, tutor, traza ni soluciones; el laboratorio y las lecciones se bloquean. Sus 14 problemas no aparecen en ninguna lección.
-- **Repaso espaciado**: cada problema vuelve a los 1, 3, 7, 14, 30 y 60 días.
-- **Enunciados detallados**: qué recibes, qué regresas, ejemplo explicado paso a paso y casos a cuidar.
-- **Laboratorio** para trazar cualquier código y **chuleta** de Python con el costo de cada operación.
-- Racha, XP, meta diaria configurable y navegación hacia atrás sin perder lo ganado.
+**Also:**
+- **Unaided exams**: 8 timed exams with no hints, tutor, trace or solutions; the lab and the lessons are locked. Their 14 problems do not appear in any lesson.
+- **Spaced review**: each problem comes back after 1, 3, 7, 14, 30 and 60 days.
+- **Detailed statements**: what you receive, what you return, an example explained step by step and cases to watch out for.
+- **Lab** to trace any code and a Python **cheat sheet** with the cost of each operation.
+- Streak, XP, configurable daily goal and backward navigation without losing what you earned.
 
-## Cómo probarlo
+## How to try it
 
-### En vivo
+### Live
 
 **https://traza-murex-five.vercel.app**
 
-Desplegado en Vercel como sitio estático (sin build; ver `vercel.json`). Cada push a `main` se publica solo. Fuera de Claude no aparecen el tutor ni el dictado, la revisión de tu idea pasa a autoevaluación y el progreso se guarda en `localStorage` de tu navegador. Todo lo demás (Python, trazas, tests, detector, exámenes) funciona igual.
+Deployed on Vercel as a static site (no build; see `vercel.json`). Every push to `main` is published automatically. Outside Claude, the tutor and dictation do not appear, the review of your idea becomes a self-assessment and progress is saved in your browser's `localStorage`. Everything else (Python, traces, tests, detector, exams) works the same.
 
 ### Local
 
-Necesitas Python 3 y conexión a internet (Pyodide, CodeMirror y las fuentes se cargan de CDN).
+You need Python 3 and an internet connection (Pyodide, CodeMirror and the fonts load from a CDN).
 
 ```bash
 git clone https://github.com/renecano/traza.git
 cd traza
 python3 -m http.server 8000
-# abre http://localhost:8000
+# open http://localhost:8000
 ```
 
-También puedes abrir `index.html` directo, pero así el navegador no permite workers: Python corre en la misma página y un ciclo infinito dentro de los tests puede congelar la pestaña (las trazas sí se detienen solas). Con el servidor local, Python corre en un worker aislado.
+You can also open `index.html` directly, but then the browser does not allow workers: Python runs on the page itself and an infinite loop inside the tests can freeze the tab (traces do stop on their own). With the local server, Python runs in an isolated worker.
 
-## Resultados medidos
+## Measured results
 
-| Qué se midió | Resultado | Contra qué |
+| What was measured | Result | Against what |
 |---|---|---|
-| Prueba de velocidad de la app | Distingue en **32 de 32** problemas: la solución de referencia queda bajo ¼ del límite y la versión ingenua lo supera | Una versión ingenua de cada problema (doble ciclo, `in` sobre lista, `sum` repetido, `.remove` en ciclo…) |
-| Velocidad | La versión ingenua fue entre **69 y 9,575 veces** más lenta (o pasó de 10 s); la referencia, entre 0.9 y 34.9 ms | Misma entrada grande, CPython 3.13 |
-| Detector de errores | **24 de 24** errores sembrados reconocidos con su tipo correcto | 24 ejercicios de depuración, dos por tipo |
-| Falsos positivos del detector | **0** sobre 42 soluciones correctas | Todas las soluciones de referencia, forzando el modo "falló" |
-| Contenido | 42 soluciones, 27 ejercicios de huecos, 55 trazas, 71 preguntas y 42 enunciados explicados, todos verificados contra el motor | `tests/validate.py` |
-| Recorrido completo | Pasa en Chromium: lección guiada completa, regresar pasos, comparar soluciones, depuración, práctica, examen, examen en blanco (vale 0), modo `file://`, celular en modo oscuro | `tests/e2e.py` |
+| The app's speed test | Discriminates in **32 of 32** problems: the reference solution stays under ¼ of the limit and the naive version exceeds it | A naive version of each problem (double loop, `in` on a list, repeated `sum`, `.remove` in a loop…) |
+| Speed | The naive version was between **69 and 9,575 times** slower (or took over 10 s); the reference, between 0.9 and 34.9 ms | Same large input, CPython 3.13 |
+| Mistake detector | **24 of 24** seeded mistakes recognized with their correct type | 24 debugging exercises, two per type |
+| Detector false positives | **0** over 42 correct solutions | All reference solutions, forcing "failed" mode |
+| Content | 42 solutions, 27 fill-in-the-blank exercises, 55 traces, 71 questions and 42 explained statements, all verified against the engine | `tests/validate.py` |
+| Full walkthrough | Passes in Chromium: complete guided lesson, going back steps, comparing solutions, debugging, practice, exam, blank exam (scores 0), `file://` mode, phone in dark mode | `tests/e2e.py` |
 
-Tabla completa por problema: [docs/resultados.md](docs/resultados.md). Se regenera con `npm run benchmark`.
+Full table by problem: [docs/resultados.md](docs/resultados.md). It is regenerated with `npm run benchmark`.
 
-**Lo que no está medido:** el efecto de Traza en el aprendizaje. No hay todavía un estudio con usuarios; las decisiones se apoyan en la literatura citada, no en datos propios.
+**What is not measured:** Traza's effect on learning. There is no user study yet; the decisions rest on the cited literature, not on our own data.
 
-## Mapa del repo
+## Repo map
 
 ```
 traza/
-├── index.html              página: carga fuentes, CodeMirror y scripts
-├── app.js                  interfaz: sesión por segmentos, pasos, visualizador, editor, exámenes, progreso
-├── app.css                 estilos (tema claro y oscuro)
-├── worker.js               Web Worker que carga Pyodide y el motor
-├── engine.py               motor en Python: trazar, tests, velocidad, detector de errores
-├── engine.js               engine.py empaquetado (generado: npm run build:engine)
-├── content.js              unidades, lecciones, 18 problemas, chuleta
-├── content-extra.js        6 problemas más + banco de exámenes
-├── content-learn.js        catálogo de errores, ejercicios de depuración, patrones
-├── content-spec.js         enunciados detallados de los 42 problemas
-├── scripts/build_engine.py genera engine.js
+├── index.html              page: loads fonts, CodeMirror and scripts
+├── app.js                  interface: segmented session, steps, visualizer, editor, exams, progress
+├── app.css                 styles (light and dark theme)
+├── worker.js               Web Worker that loads Pyodide and the engine
+├── engine.py               Python engine: tracing, tests, speed, mistake detector
+├── engine.js               engine.py bundled (generated: npm run build:engine)
+├── content.js              units, lessons, 18 problems, cheat sheet
+├── content-extra.js        6 more problems + exam bank
+├── content-learn.js        mistake catalog, debugging exercises, patterns
+├── content-spec.js         detailed statements for the 42 problems
+├── scripts/build_engine.py generates engine.js
 ├── tests/
-│   ├── validate.py         valida todo el contenido contra el motor real
-│   ├── dump.js             exporta el contenido a JSON para el validador
-│   ├── e2e.py              recorrido completo en Chromium (Playwright)
-│   └── benchmark.py        referencia vs. ingenua → docs/resultados.md
-├── docs/                   metodología, arquitectura, detector, contenido, resultados
+│   ├── validate.py         validates all the content against the real engine
+│   ├── dump.js             exports the content to JSON for the validator
+│   ├── e2e.py              full walkthrough in Chromium (Playwright)
+│   └── benchmark.py        reference vs. naive → docs/resultados.md
+├── docs/                   methodology, architecture, detector, content, results
 └── .github/workflows/ci.yml
 ```
 
-## Contenido y fuentes
+## Content and sources
 
-- **8 unidades, 37 lecciones**: sintaxis base (listas, diccionarios, sets, strings), complejidad, y los patrones hash map, dos punteros, ventana deslizante, pila, búsqueda binaria y sumas prefijo. **24 problemas** en la ruta y **14** solo de examen.
-- Los problemas están inspirados en problemas públicos de [LeetCode](https://leetcode.com) y se citan por número. Enunciados, ejemplos explicados, pistas, soluciones y tests están escritos para este proyecto, en español. Traza no está afiliado a LeetCode.
-- Cómo agregar problemas y qué verifica el validador: [docs/contenido.md](docs/contenido.md).
+- **8 units, 37 lessons**: basic syntax (lists, dictionaries, sets, strings), complexity, and the patterns hash map, two pointers, sliding window, stack, binary search and prefix sums. **24 problems** in the path and **14** only in exams.
+- The problems are inspired by public [LeetCode](https://leetcode.com) problems and cited by number. Statements, explained examples, hints, solutions and tests are written for this project, in Spanish. Traza is not affiliated with LeetCode.
+- How to add problems and what the validator checks: [docs/contenido.md](docs/contenido.md).
 
-**Dependencias de terceros** (se cargan de CDN, no se incluyen en el repo):
+**Third-party dependencies** (loaded from a CDN, not included in the repo):
 
-| Dependencia | Uso | Licencia |
+| Dependency | Use | License |
 |---|---|---|
-| [Pyodide](https://pyodide.org) 0.26.4 | Python en el navegador | MPL-2.0 |
-| [CodeMirror](https://codemirror.net/5/) 5.65.16 | Editor de código | MIT |
-| [Red Hat Display, Text y Mono](https://fonts.google.com/?query=red+hat) | Tipografía | SIL Open Font License 1.1 |
+| [Pyodide](https://pyodide.org) 0.26.4 | Python in the browser | MPL-2.0 |
+| [CodeMirror](https://codemirror.net/5/) 5.65.16 | Code editor | MIT |
+| [Red Hat Display, Text and Mono](https://fonts.google.com/?query=red+hat) | Typography | SIL Open Font License 1.1 |
 
-## IA responsable
+## Responsible AI
 
-El tutor solo existe cuando Traza corre dentro de Claude, a través de la capacidad de artifacts que permite a una página consultar a Claude.
+The tutor only exists when Traza runs inside Claude, through the artifact capability that lets a page query Claude.
 
-- **Qué hace:** revisa tu idea antes de programar, explica qué pide un enunciado con otro ejemplo y da una pista sobre tu código.
-- **Qué tiene prohibido** (en el propio prompt): dar la solución, escribir código que resuelva el problema, mencionar el algoritmo al explicar un enunciado. Respuestas cortas que terminan en una pregunta.
-- **Dónde no aparece:** en los exámenes no hay tutor. Fuera de Claude los botones no aparecen y la revisión de tu idea pasa a autoevaluación contra una idea de referencia.
-- **Qué datos se envían:** el enunciado, tu código, el resultado de tus tests y lo que escribas en la caja. Nada más. El progreso se guarda en la base privada del artifact (dentro de Claude) o en `localStorage` (fuera de Claude); no hay servidor propio ni analítica.
-- **Lo que puede fallar:** el tutor puede equivocarse o dar una pista demasiado directa. La calificación nunca depende del tutor: depende de los tests.
+- **What it does:** reviews your idea before you code, explains what a statement asks with another example and gives a hint about your code.
+- **What it is forbidden to do** (in the prompt itself): give the solution, write code that solves the problem, mention the algorithm when explaining a statement. Short answers that end in a question.
+- **Where it does not appear:** there is no tutor in exams. Outside Claude the buttons do not appear and the review of your idea becomes a self-assessment against a reference idea.
+- **What data is sent:** the statement, your code, the result of your tests and what you type in the box. Nothing else. Progress is saved in the artifact's private database (inside Claude) or in `localStorage` (outside Claude); there is no server of our own and no analytics.
+- **What can go wrong:** the tutor can be mistaken or give a hint that is too direct. Grading never depends on the tutor: it depends on the tests.
 
-## Límites
+## Limits
 
-- **Solo Python.** No hay C++ (el lenguaje de ICPC) todavía.
-- **Contenido limitado:** 24 problemas en la ruta y 14 de examen; no cubre árboles, grafos, heaps, recursión ni programación dinámica.
-- **El detector es heurístico:** se validó con errores escritos para el proyecto, no con una muestra de errores reales de estudiantes. Puede no reconocer un error o, en casos raros, marcar un `in` sobre un parámetro que en realidad es un set.
-- **Los límites de velocidad dependen de la máquina:** tienen margen (la referencia queda bajo ¼ del límite en CPython; Pyodide es unas 2–3 veces más lento), pero en un equipo muy lento una solución correcta podría marcarse como lenta.
-- **Sin cuentas propias:** fuera de Claude el progreso vive en un solo navegador.
-- **Requiere internet** para cargar Pyodide y CodeMirror.
-- **El efecto en el aprendizaje no está medido** (ver Resultados).
+- **Python only.** There is no C++ (the ICPC language) yet.
+- **Limited content:** 24 problems in the path and 14 in exams; it does not cover trees, graphs, heaps, recursion or dynamic programming.
+- **The detector is heuristic:** it was validated with mistakes written for the project, not with a sample of real student mistakes. It may fail to recognize a mistake or, in rare cases, flag an `in` on a parameter that is actually a set.
+- **Speed limits depend on the machine:** they have margin (the reference stays under ¼ of the limit in CPython; Pyodide is about 2–3 times slower), but on a very slow computer a correct solution could be marked as slow.
+- **No accounts of its own:** outside Claude, progress lives in a single browser.
+- **Requires internet** to load Pyodide and CodeMirror.
+- **The effect on learning is not measured** (see Measured results).
 
-## Siguiente paso
+## Next steps
 
-1. **Dominio propio** (por ejemplo, un subdominio de renecano.com) en lugar del de Vercel.
-2. **Cuentas y sincronización** fuera de Claude, para no depender de un solo navegador.
-3. **Tutor fuera de Claude** mediante una API propia, con las mismas reglas.
-4. **Más contenido:** árboles, grafos, heaps, recursión y programación dinámica; ruta en C++ para ICPC.
-5. **Medir:** recopilar intentos reales (con permiso) para evaluar el detector y el efecto de cada tipo de paso.
+1. **Own domain** (for example, a subdomain of renecano.com) instead of the Vercel one.
+2. **Accounts and sync** outside Claude, so as not to depend on a single browser.
+3. **Tutor outside Claude** through our own API, with the same rules.
+4. **More content:** trees, graphs, heaps, recursion and dynamic programming; a C++ path for ICPC.
+5. **Measure:** collect real attempts (with permission) to evaluate the detector and the effect of each type of step.
 
 ## Tests
 
 ```bash
-npm install                                             # pyodide y codemirror, solo para pruebas
+npm install                                             # pyodide and codemirror, for tests only
 pip install -r requirements-dev.txt && python -m playwright install chromium
 
-npm run validate     # todo el contenido contra el motor real
-npm run e2e          # recorrido completo en Chromium (capturas en test-results/)
-npm run benchmark    # regenera docs/resultados.md
+npm run validate     # all the content against the real engine
+npm run e2e          # full walkthrough in Chromium (screenshots in test-results/)
+npm run benchmark    # regenerates docs/resultados.md
 ```
 
-La CI (`.github/workflows/ci.yml`) corre el validador, revisa que `engine.js` esté al día y ejecuta el recorrido completo en Chromium.
+CI (`.github/workflows/ci.yml`) runs the validator, checks that `engine.js` is up to date and runs the full walkthrough in Chromium.
 
-## Licencia y atribución
+## License and attribution
 
-Código y contenido bajo licencia [MIT](LICENSE) © 2026 Rene Emiliano Cano Fuentes.
+Code and content under the [MIT](LICENSE) license © 2026 Rene Emiliano Cano Fuentes.
 
-- Problemas inspirados en LeetCode, citados por número; textos propios.
-- Metodología basada en Lister et al. (2004), Guo (2013), Roediger y Karpicke (2006), Cepeda et al. (2006), Rohrer y Taylor (2007) y Parsons y Haden (2006). Referencias completas en [docs/metodologia.md](docs/metodologia.md).
-- Hecho con ayuda de Claude (Anthropic).
+- Problems inspired by LeetCode, cited by number; texts are our own.
+- Methodology based on Lister et al. (2004), Guo (2013), Roediger and Karpicke (2006), Cepeda et al. (2006), Rohrer and Taylor (2007) and Parsons and Haden (2006). Full references in [docs/metodologia.md](docs/metodologia.md).
+- Made with help from Claude (Anthropic).
